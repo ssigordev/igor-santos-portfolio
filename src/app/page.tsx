@@ -8,12 +8,12 @@ export default function Home() {
         <Menu />
         <Background />
         <section className="relative z-5 flex min-h-screen items-center justify-center px-6 py-24">
-          <div className="w-full max-w-md rounded-2xl border border-white/20 bg-white/5 p-8 text-white shadow-xl backdrop-blur-xxs">
+          <div className="w-full max-w-md rounded-2xl border border-white/20 bg-green-400/5 p-8 text-white shadow-xl backdrop-blur-xxs">
             <p className="mb-2 text-sm font-medium uppercase tracking-[0.2em] text-white/70">
               Efeito de vidro
             </p>
             <h1 className="text-2xl font-semibold">Glassmorphism</h1>
-            <p className="mt-3 text-white/80">
+            <p className="mt-3 text-green-400/80">
               Uma superfície translúcida com desfoque do fundo, borda suave e sombra.
             </p>
           </div>
