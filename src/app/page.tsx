@@ -15,6 +15,11 @@ import {
 
 const stack = ["React", "Next.js", "TypeScript", "Node.js", "Tailwind CSS", "APIs"];
 
+const whatsapp = {
+  phone: "5582996822030",
+  message: "Olá, Igor! Encontrei seu portfólio e gostaria de conversar sobre um projeto.",
+};
+
 const capabilities = [
   {
     number: "01",
@@ -80,7 +85,9 @@ export default function Home() {
         </nav>
 
         <a
-          href="#contato"
+          href={`https://wa.me/${whatsapp.phone}?text=${encodeURIComponent(whatsapp.message)}`}
+          target="_blank"
+          rel="noreferrer"
           className="group inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2.5 text-xs font-medium text-white transition hover:border-[#b7f36b]/50 hover:text-[#b7f36b] sm:px-5 sm:text-sm"
         >
           Vamos conversar
