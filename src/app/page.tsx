@@ -88,7 +88,7 @@ export default function Home() {
           href={`https://wa.me/${whatsapp.phone}?text=${encodeURIComponent(whatsapp.message)}`}
           target="_blank"
           rel="noreferrer"
-          className="group inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2.5 text-xs font-medium text-white transition hover:border-[#b7f36b]/50 hover:text-[#b7f36b] sm:px-5 sm:text-sm"
+          className="group inline-flex items-center gap-3 rounded-full bg-[#b7f36b] px-6 py-3.5 text-sm font-semibold text-[#11150d] transition hover:bg-[#c7ff80]"
         >
           Vamos conversar
           <ArrowUpRight
