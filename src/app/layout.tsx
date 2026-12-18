@@ -1,4 +1,3 @@
-import Menu from "./components/menu/page";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -14,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Igor Santos - Frontend Developer",
-  description: "Igor Santos is a Frontend Developer with a passion for creating beautiful and functional web applications. With expertise in React, Next.js, and modern web technologies, Igor delivers high-quality solutions that enhance user experiences.",
+  title: "Igor Santos | Desenvolvedor Full Stack",
+  description:
+    "Conheça Igor Santos, desenvolvedor full stack. Interfaces, APIs e produtos digitais construídos com propósito.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col ">
         {children}
-        </body>
+      </body>
     </html>
   );
 }
