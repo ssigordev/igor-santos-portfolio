@@ -173,6 +173,7 @@ export default function Home() {
               src="/igor-santos.jpeg"
               alt="Igor Santos, desenvolvedor full stack"
               fill
+              loading="eager"
               sizes="(max-width: 1024px) 85vw, 42vw"
               className="object-cover object-[center_35%]"
             />
